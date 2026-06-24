@@ -1,0 +1,6 @@
+fastapi>=0.98
+uvicorn[standard]>=0.22
+redis>=4.5
+python-ahocorasick>=2.0.0
+bcc>=0.7.0
+psutil>=5.9.0
